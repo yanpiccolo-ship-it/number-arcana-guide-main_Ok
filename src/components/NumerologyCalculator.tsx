@@ -342,66 +342,7 @@ export const NumerologyCalculator = () => {
         </section>
       )}
 
-      {/* SEO / GEO FAQs: placed after the report offer and before the footer */}
-      <section aria-labelledby="faq-heading" className="px-4 py-8 border-t border-border/30">
-        <div className="max-w-3xl mx-auto">
-          <h2 id="faq-heading" className="font-serif text-xl md:text-2xl text-center mb-2">
-            {language === 'es' ? 'Preguntas frecuentes sobre numerología' : language === 'it' ? 'Domande frequenti sulla numerologia' : 'Numerology Calculator: Frequently Asked Questions'}
-          </h2>
-          <p className="text-sm text-muted-foreground text-center mb-5">
-            {language === 'es'
-              ? 'Respuestas sobre los números personales, el cálculo numerológico y los informes personalizados.'
-              : language === 'it'
-                ? 'Risposte sui numeri personali, il calcolo numerologico e i report personalizzati.'
-                : 'Answers about personal numbers, numerology calculations, and personalized reports.'}
-          </p>
-          <div className="space-y-3">
-            {(language === 'es' ? [
-              ['¿Qué es una calculadora de numerología?', 'Es una herramienta que aplica métodos numerológicos tradicionales a datos como el nombre y la fecha de nacimiento para ofrecer una interpretación simbólica y una oportunidad de reflexión personal.'],
-              ['¿Qué números calcula esta herramienta?', 'Calcula el número del destino, el número del alma, el número de personalidad y el número del año personal, según los datos que introduzcas.'],
-              ['¿Cómo se calcula el número del destino?', 'En la numerología basada en el nombre, se asignan valores numéricos a las letras y se reducen siguiendo las reglas del método utilizado. La interpretación es simbólica, no una predicción científica.'],
-              ['¿Qué representa el número del alma?', 'Tradicionalmente, se asocia con deseos internos y motivaciones personales y se calcula a partir de las vocales del nombre.'],
-              ['¿Qué representa el número de personalidad?', 'En la numerología tradicional, se interpreta como una representación simbólica de cómo una persona puede mostrarse ante los demás y se calcula a partir de las consonantes del nombre.'],
-              ['¿Qué es el año personal?', 'Es un cálculo numerológico anual que combina el día y el mes de nacimiento con el año elegido para ofrecer un tema simbólico de reflexión.'],
-              ['¿Necesito mi nombre completo y fecha de nacimiento?', 'Para obtener los resultados de esta calculadora, introduce tu nombre y fecha de nacimiento en los campos solicitados. Utiliza únicamente información que te sientas cómoda compartiendo.'],
-              ['¿En qué consiste el informe numerológico completo?', 'El informe de pago ofrece una lectura ampliada de los resultados. Revisa la descripción y el precio que aparecen en la sección del informe antes de comprar.'],
-              ['¿La numerología puede predecir el futuro?', 'La numerología es una práctica interpretativa y espiritual, no un método científicamente validado para predecir acontecimientos ni sustituye el asesoramiento profesional.'],
-            ] : language === 'it' ? [
-              ['Che cos’è una calcolatrice numerologica?', 'È uno strumento che applica metodi numerologici tradizionali al nome e alla data di nascita per proporre un’interpretazione simbolica e uno spunto di riflessione personale.'],
-              ['Quali numeri calcola questo strumento?', 'Calcola il numero del destino, il numero dell’anima, il numero della personalità e il numero dell’anno personale in base ai dati inseriti.'],
-              ['Come si calcola il numero del destino?', 'Nella numerologia basata sul nome, alle lettere vengono assegnati valori numerici che si riducono secondo le regole del metodo utilizzato. L’interpretazione è simbolica, non una previsione scientifica.'],
-              ['Che cosa rappresenta il numero dell’anima?', 'Tradizionalmente è associato ai desideri interiori e alle motivazioni personali e viene calcolato a partire dalle vocali del nome.'],
-              ['Che cosa rappresenta il numero della personalità?', 'Nella numerologia tradizionale rappresenta simbolicamente il modo in cui una persona può apparire agli altri e viene calcolato a partire dalle consonanti del nome.'],
-              ['Che cos’è l’anno personale?', 'È un calcolo numerologico annuale che combina giorno e mese di nascita con l’anno scelto per offrire un tema simbolico di riflessione.'],
-              ['Servono il nome completo e la data di nascita?', 'Per ottenere i risultati, inserisci il nome e la data di nascita nei campi richiesti. Condividi solo le informazioni che ti senti a tuo agio a fornire.'],
-              ['Che cosa include il report numerologico completo?', 'Il report a pagamento offre una lettura più approfondita dei risultati. Prima dell’acquisto, consulta la descrizione e il prezzo mostrati nella sezione dedicata.'],
-              ['La numerologia può predire il futuro?', 'La numerologia è una pratica interpretativa e spirituale, non un metodo scientificamente convalidato per prevedere eventi e non sostituisce una consulenza professionale.'],
-            ] : [
-              ['What is a numerology calculator?', 'It is a tool that applies traditional numerology methods to details such as a name and date of birth to offer a symbolic interpretation and a prompt for personal reflection.'],
-              ['Which numbers does this calculator provide?', 'It calculates the Destiny Number, Soul Number, Personality Number, and Personal Year Number based on the information you enter.'],
-              ['How is the Destiny Number calculated?', 'In name-based numerology, letters are assigned numerical values and reduced according to the method being used. The interpretation is symbolic, not a scientific prediction.'],
-              ['What does the Soul Number represent?', 'Traditionally, it is associated with inner wishes and personal motivations and is calculated from the vowels in a name.'],
-              ['What does the Personality Number represent?', 'In traditional numerology, it symbolically describes how a person may present themselves to others and is calculated from the consonants in a name.'],
-              ['What is a Personal Year Number?', 'It is an annual numerology calculation combining the day and month of birth with a selected year to suggest a symbolic theme for reflection.'],
-              ['Do I need my full name and date of birth?', 'To receive results from this calculator, enter your name and birth date in the requested fields. Only share information you feel comfortable providing.'],
-              ['What is included in the full numerology report?', 'The paid report provides an expanded reading of your results. Review the report description and displayed price in the report section before purchasing.'],
-              ['Can numerology predict the future?', 'Numerology is an interpretive and spiritual practice, not a scientifically validated way to predict events, and it does not replace professional advice.'],
-            ]).map(([question, answer]) => (
-              <details key={question} className="rounded-lg border border-border/60 px-4 py-3">
-                <summary className="cursor-pointer font-medium text-sm md:text-base">{question}</summary>
-                <p className="pt-3 text-sm text-muted-foreground leading-relaxed">{answer}</p>
-              </details>
-            ))}
-          </div>
-        </div>
-      </section>
 
-      {/* Footer Branding */}
-      <footer className="mt-2 pt-6 border-t border-border/30 text-center pb-4">
-        <p className="text-[10px] text-muted-foreground font-serif italic tracking-wider">
-          Design by Just Bee Brand Agency
-        </p>
-      </footer>
     </div>
   );
 };
